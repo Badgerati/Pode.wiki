@@ -7,7 +7,7 @@ Projects are tools, modules, sites, etc, where the source code/tool is publicly 
 
 | Name | Description |
 | ---- | ----------- |
-| None yet | Be the first! |
+| [scupPS](https://scupps.de/) | System Center Endpoint Configuration Manager Approval and User Portal |
 
 ## Ideas
 Ideas are anything that you've built, but you cannot link to, as they could be private, but you still want to share the idea with the community!
